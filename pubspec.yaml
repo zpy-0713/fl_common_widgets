@@ -1,0 +1,21 @@
+name: fl_common_widgets
+description: Common Flutter widgets for Qianniao Cloud platform.
+version: 0.0.1
+homepage: https://github.com/zpy-0713/fl_common_widgets
+
+environment:
+  sdk: ">=3.0.5 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
